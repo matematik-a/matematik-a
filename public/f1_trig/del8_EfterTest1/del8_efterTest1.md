@@ -2,7 +2,7 @@
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
 
 
-# Matematik A - Opfølgning test 1 & Sinus- og Cosinus-relationerne 
+# Matematik A - Anvendelse af Cosinus-relationerne og lidt Sinus-relationerne 
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
 
@@ -13,20 +13,6 @@
 
 ---
 ---
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
-
-## Opfølgning på Test 1 - Trigonometri
-
-Se testen og løsninger til test nr. 1 trigonometri: [Test 1 - Trigonometri](/afleveringer/test1/test1.md)</br>
-    
-
-Svar på Spørgeskema om karakter og sværhed: [Spørgeskema - google](https://docs.google.com/forms/d/e/1FAIpQLSfS2SQCEc5eONzvTgVXEbpk9ICf1UU4woEl_kS_0R6ZV7I3Ug/viewform?usp=dialog)
-
-
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
------
------
 
 ## Modul nr. 1
 
@@ -36,17 +22,14 @@ Træning af beviser
 - Bevis : Sinusrelationer - højde udenfor trekant
 
 - Bevis : Cosinusrelationerne
-
-
-
-
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
-<!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
 ------
 ------
 
 ## Modul nr. 2
 
-Opgaveregning - opgave 6.21 til og med 6.28: [opgave 6.21-6.28](/del8_EfterTest1/opgPlusA612til628.pdf)
 
+
+Opgaveregning - Lav følgende opgaver i denne rækkefølge 6.22, 6.28 og hele 6.27: [Se opgaver her 6.21-6.28](/f1_trig/del8_EfterTest1/opgPlusA612til628.pdf)
+
+---
 ---
