@@ -1,4 +1,4 @@
-# 2G - Forløb 11 del.13
+# 2G - Forløb 11 del.14
 ## Emne : Opgaveregning i "Monotonilinjer", "Væksthastighed" og "Optimering"
 ### Materiale : PlusA Systime kap 13.8, kap 13.9 og kap 13.10
 

@@ -1,4 +1,4 @@
-# 2G - Forløb 11 del.10
+# 2G - Forløb 11 del.12
 ## Emne : "Ligning for tangent" og "Monotoniforhold"
 ### Materiale : PlusA Systime kap 13.7 + 13.8
 
