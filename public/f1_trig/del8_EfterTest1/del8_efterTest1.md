@@ -2,7 +2,7 @@
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
 
 
-# Matematik A - Anvendelse af Cosinus-relationerne og lidt Sinus-relationerne 
+# Matematik A - Cosinus-relationerne og Opgaver 
 
 <!-- ----------------------------------------------------------------------------------------------------------------------------------------------- -->
 
@@ -15,13 +15,24 @@
 ---
 
 ## Modul nr. 1
+Cosinusrelationerne kaldes også for udvidet Pythagoras
 
+$ c^2 = a^2 + b^2 - 2 \cdot a \cdot b \cdot cos(C) $
 
-Træning af beviser
+### Cosinurelationen anvendes:
+Kan bruges til at bestemme sidelængder i vilkårlige trekanter, når man kender to sidelængder og den mellemliggende vinkel, eller til at bestemme vinkler i vilkårlige trekanter, når man kender alle tre sidelængder.
 
-- Bevis : Sinusrelationer - højde udenfor trekant
+SAS eller SSS
 
-- Bevis : Cosinusrelationerne
+### Sinusrelationen anvendes:
+Kan bruges til at bestemme vinkler i vilkårlige trekanter, når man kender to vinkler og en sidelængde.
+
+SSA eller ASA
+
+### Træning af bevis for Cosinusrelationerne
+
+Gå i grupper og træn beviset så I kan fremlægge det for klassen. I skal kunne argumentere for de enkelte trin i beviset.
+
 ------
 ------
 

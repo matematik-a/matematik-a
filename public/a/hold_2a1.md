@@ -91,7 +91,7 @@
 |         |                                                                                                   |
 | d.26/11 | [Opgaveregning i Monotonilinjer 13.8, Væksthastighed 13.9 og Optimering 13.10](/f11_2g_diff/del14.md)   |
 |         |                                                                                                   |
-| d.7/12  | [Monotonilinjen](/f11_2g_diff/del15.md)                                                                                              |
+| d.7/12  | [Bevis af Monotonisætningen](/f11_2g_diff/del15.md) og [Bryggeri projektet](/projekter/Bryggeriet.md)    |
 |         |                                                                                                   |
 | -       | Projekt i differentialregning ca. 8 moduler, det meste af december                                |
 

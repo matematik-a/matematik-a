@@ -8,56 +8,82 @@
 
 Monotoniforholdet for en funktion kan bestemmes ved at se på differentialkvotienten $f'(x)$
 
-- Hvis $f'(x) > 0$ for alle x i et interval, så er funktionen voksende i dette interval
-- Hvis $f'(x) < 0$ for alle x i et interval, så er funktionen aftagende i dette interval
-- Hvis $f'(x) = 0$ for alle x i et interval, så er funktionen konstant i dette interval
+<table>
+<tr>
+<td>
+- Hvis $f'(x) > 0$ for alle x i et interval, så er funktionen voksende i dette interval </br>
+- Hvis $f'(x) < 0$ for alle x i et interval, så er funktionen aftagende i dette interval </br>
+- Hvis $f'(x) = 0$ for alle x i et interval, så er funktionen konstant i dette interval </br>
+</td>
+</tr>
+</table>
+
 -----------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------
 
-## Monotonisætningen formuleret med "ord"
+## Monotonisætningen del 1, formuleret med "ord", ikke et bevis
 
-Da $f'(x)$ er positiv i hele intervallet er det nødvndigt at alle $f(x2) > f(1)$ for alle $x2>x1$ i intervallet, da $\frac{f(x2)-f(x1)}{x2-x1}$ for x2-x1 gående mod 0 faktisk er definitionen af differntialkvotienen $f'(x)$ 
+Man kunne tænke, at hvis $f'(x)>0$ for alle $x$ i intervallet, behøver man ikke
+bevise monotonisætningen. Alle steder i intervallet kan man jo opskrive en
+positiv grænseværdi, hvis man lidt løst sagt kigger på to punkter, der ligger
+"tilstrækkeligt tæt", og dermed tænker man let, at alle disse punkter ligger
+"ordnet", da $f'(x)>0$ i hele intervallet.
 
-## Hvorfor ovenstående ikke godtages som bevis!
+Men i matematikken er det ikke muligt på denne måde at gå "direkte" fra
+grænseværdierne til den globale orden. Hver grænseværdi fortæller nemlig kun
+noget om en "tilstrækkelig lille" afstand på intervallet og ikke noget om
+forholdet mellem vilkårlige afstande på tallinjen.
 
-Definitionen af \(f'(x)\) er en grænseværdi, som kun beviser, at funktionen stiger, når to punkter ligger uendeligt tæt på hinanden – ikke når de ligger langt fra hinanden. Da man i de reelle tal ikke bare kan lægge uendeligt mange små skridt sammen ét ad gangen, mangler man stadig Middelværdisætningen som den matematiske bro, der forbinder det uendeligt små med store afstande i intervallet.
-
-## Middelværdisætningen formuleret som "ord":
-
-Man kan sige at middelværdisætningen siger at i et interval x= [a,b] vil en kontinuert funktion nødvendigvis have et sted en hældning, der svarer til den rette linje imellem punkterne. Da den skal ramme begge endepunkter
+Derfor har vi i gymnasiet valgt at bevise monotonisætningen vha.
+middelværdisætningen, der forbinder de små afstande, som grænseværdien
+udtaler sig om, med vilkårlige afstande.
 
 --------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------
 
 ## BEVIS
 
-### Middelværdisætningen - del.1
+### Del 1 : Bevis af middelværdisætningen
 
+
+<table>
+<tr>
+<td>
 Middelværdisætningen siger at hvis en funktion $f$ er differentiabel på et interval $[a,b]$, så findes der et punkt $c \in (a,b)$, hvor differentialkvotienten $f'(c)$ er lig med den gennemsnitlige ændring af funktionen over intervallet, dvs.
 
 $ \Large f'(c) = \frac{f(b)-f(a)}{b-a} $
+</td>
+</tr>
+</table>
 
-#### 1 : Vi betragter $ g(x) $, ret linje imellem $ (a,f(a)) $ og $ (b,f(b)) $ 
+#### 1 : Vi betragter "en ret linje" $ g(x) $, imellem $ (a,f(a)) $ og $ (b,f(b)) $ 
 
 $g'(x) = \frac{f(b)-f(a)}{b-a}$
 
-#### 2 : Vi betragter $ h(x) = f(x) - g(x) $ 
+#### 2 : Vi betragter "afstanden til den rette linje", $ h(x) = f(x) - g(x) $ 
 
 Hvis vi antager at $ h'(c) = 0 $ for c et sted i intervallet gælder:
 
 $ h'(c) = f'(c) - \frac{f(b)-f(a)}{b-a} \Leftrightarrow f'(c) = \frac{f(b)-f(a)}{b-a} $
 
 
-#### 3 : h'(c) = 0 for en værdi c i intervallet bevises $
+#### 3 : Det bevises at $h'(c)=0$ , hvor c er i intervallet
 
 Hvis h ikke er konstant har den maksimum og minimum et andet sted end i endpunkterne
-Derfor findes et c så $ h'(c) =0 $
+Derfor findes et c så $h'(c)=0$
 
 ----------------------------------------------------------------------------------------------------------
 
 ### Monotonisætningen - første sætning - del.2
 
+<table>
+<tr>
+<td>
+
 - Hvis $f'(x) > 0$ for alle x i et interval, så er funktionen voksende i dette interval
+</td>
+</tr>
+</table>
 
 #### Middelværdisætningen siger at for to tilfældige værdier x2 > x1
 
