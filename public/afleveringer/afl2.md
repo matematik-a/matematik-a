@@ -6,21 +6,8 @@ Afleveringen skal afleveres som en ***pdf-fil*** på lectio, under ***"Matematik
 
 ---
 
-Forslag til tegning af trekanter i Maple (du skal kende siderne i trekanten på forhånd):
-
-```
-with(geometry);
-
-point(A, 0, 0);
-point(C, b, 0);
-point(B, b, a);
-triangle(T, [A, B, C]);
-draw(T, axes = normal);
-```
-
-Eller brug Geogebra til at tegne trekanter og aflæse vinkler og sider.</br>
-Tag et screenshot og indsæt i dit dokument.
-
+Brug evt. Geogebra til at tegne trekanter og aflæse vinkler og sider.</br>
+Tag et screenshot og indsæt i dit maple-dokument.
 
 ----
 
