@@ -43,7 +43,7 @@ En trekant \( \triangle ABC \) , er  givet ved:
 
 a.) Beregn ukendte vinkler og sider i trekanten.
 
-b.) Tegn trekanten i et koordinatsystem, hvor punkt A ligger i origo, og siden a ligger på x-aksen.
+b.) Tegn trekanten i et koordinatsystem, hvor punkt A ligger i origo, og siden b ligger på x-aksen.
 
 ## Nedenstående opgave er fra eksamensættet Matematik A - HTX maj 2025
 
