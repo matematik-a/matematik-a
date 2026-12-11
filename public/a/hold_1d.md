@@ -19,7 +19,7 @@
 |     |25/11-26  | [Eksakte værdier for cos,sin og tan](/f1_trig/del5_trig_ovelser/del5.md)              |                                                                  |
 | 50  |7/12-26   | [Cosinus-relationerne og Opgaver](/f1_trig/del8_EfterTest1/del8_efterTest1.md)        | Bevis 4 : Cosinusrelationen.                                     |
 |     |9/12-26   | [Oversigt over trig-formler og Opgaver](/f1_trig/del9/del9.md) og [Opstart Aflevering 2](/afleveringer/afl2.md) |                                        |
-|     |          | <!--[Opstart aflevering 2](/afleveringer/afl2.md) og [opstart projekt 2: cykelstel](/projekter/trig_cykelstel.pdf) -->|                                  |
+|     |11/12-26  | [Matematikprojekt II: cykelstel, maks 3 personer](/projekter/trig_cykelstel.pdf)      |                                                                  |
 |     |13/12-26  |                                                                                       |  [Aflevering 2](/afleveringer/afl2.md)                           |
 |     | 6 moduler| Matematikprojekt II, maks 3 personer <!--(/f1_trig/projekter/trig_cykelstel.pdf)-->   |                                                                  |
 |     | 3 moduler| Opgaveregning - træning inden test<!--(/f1_trig/del10_opg1/del10.md)-->               |                                                                  |
