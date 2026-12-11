@@ -19,12 +19,12 @@
 |     |25/11-26  | [Eksakte værdier for cos,sin og tan](/f1_trig/del5_trig_ovelser/del5.md)              |                                                                  |
 | 50  |7/12-26   | [Cosinus-relationerne og Opgaver](/f1_trig/del8_EfterTest1/del8_efterTest1.md)        | Bevis 4 : Cosinusrelationen.                                     |
 |     |9/12-26   | [Oversigt over trig-formler og Opgaver](/f1_trig/del9/del9.md) og [Opstart Aflevering 2](/afleveringer/afl2.md) |                                        |
-|     |11/12-26  | [Matematikprojekt II: cykelstel, maks 3 personer](/projekter/trig_cykelstel.pdf)      |                                                                  |
-|     |13/12-26  |                                                                                       |  [Aflevering 2](/afleveringer/afl2.md)                           |
-|     | 6 moduler| Matematikprojekt II, maks 3 personer <!--(/f1_trig/projekter/trig_cykelstel.pdf)-->   |                                                                  |
-|     | 3 moduler| Opgaveregning - træning inden test<!--(/f1_trig/del10_opg1/del10.md)-->               |                                                                  |
-|     | 1 modul  | ***TEST 1.2***                                                                        | **Test 1.2 - Trigonometri**                                      |
-|     |          |                                                                                       | Aflever - Projekt 2 : Cykelstel<!--(/projekter/trig_cykelstel.pdf)--> |
+|     |11/12-26  | [Matematikprojekt II: Cykelstel, maks 3 personer](/projekter/trig_cykelstel.pdf)      |                                                                  |
+|     |13/12-26  |                                                                                       |***[Aflevering 2](/afleveringer/afl2.md)***                       |
+| 51  |14/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                     |                                                                  |
+|     |15/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                     |                                                                  |
+|     |17/12-26  | ***TEST 1.2*** & Træning                                                              | **Test 1.2 - Trigonometri**                                      |
+|     |20/12-26  |                                                                                       |***[Aflever - Projekt 2 : Cykelstel](/projekter/trig_cykelstel.pdf)*** |
 
 <!-- Fagliglæsning - Euklid's Elementerne<!--(/f1_trig/del9_fagliglaes/del9.md) 
  Formelsamling og Metaopgave<!--(/f1_trig/del7_cosinusrelationer/del73.md)
