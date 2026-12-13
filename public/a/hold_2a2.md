@@ -90,11 +90,14 @@
 |         |                                                                                                   |
 | d.17/11 | [Regneregler for differentiation 13.4](/f11_2g_diff/del8.md) + [Afledt funktion 13.5](/f11_2g_diff/del9.md) , [Differentiation af kendte funktioner 13.6](/f11_2g_diff/del10.md)   |
 |         |                                                                                                   |
-| d.20/12 | [Matrix-grupper bevis-træning](/f11_2g_diff/del11_2A2.md) + [Tangent-ligning kap.13.7 og Monotoniforhold kap.13.8](/f11_2g_diff/del12.md) |
+| d.20/11 | [Matrix-grupper bevis-træning](/f11_2g_diff/del11_2A2.md) + [Tangent-ligning kap.13.7 og Monotoniforhold kap.13.8](/f11_2g_diff/del12.md) |
 |         |                                                                                                   |
-| d.1/12  | kap13.9 + kap13.10 + TEST                                                                         |
+| d.15/12 | [Opgaveregning : tangenter 13.7, monotoniforhold 13.8 og optimering 13.10](/f11_2g_diff/del16.md)          |
 |         |                                                                                                   |
-| -       | Projekt i differentialregning ca. 8 moduler, det meste af december                                |
+| d.18/12 | Test i differentialregning                                                                        | 
+|         |                                                                                                   |
+|         | Projekt i differentialregning ca. 8 moduler, januar 2027.                                         |
+
 </details>
 
 ---

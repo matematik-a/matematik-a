@@ -93,7 +93,10 @@
 |         |                                                                                                   |
 | d.7/12  | [Bevis af Monotonisætningen](/f11_2g_diff/del15.md) og [Bryggeri projektet](/projekter/Bryggeriet.md)    |
 |         |                                                                                                   |
-| -       | Projekt i differentialregning ca. 8 moduler, det meste af december                                |
+| d.9/12  | Projekt i differentialregning                                |
+| d.14/12 | Projekt i differentialregning                                |
+|         |                                                                                                   |
+| d.15/12 | Test i differentialregning, 60 minutter, det meste af december                                |
 
 </details>
 
