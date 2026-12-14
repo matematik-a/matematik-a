@@ -96,7 +96,7 @@
 | d.9/12  | Projekt i differentialregning                                |
 | d.14/12 | Projekt i differentialregning                                |
 |         |                                                                                                   |
-| d.15/12 | Test i differentialregning, 60 minutter, det meste af december                                |
+| d.15/12 | [Test i differentialregning](/afleveringer/OpgavetyperTestDifferentialregning.pdf) | 
 
 </details>
 
