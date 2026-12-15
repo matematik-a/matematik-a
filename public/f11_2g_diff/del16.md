@@ -24,9 +24,9 @@ Her ses et eksempel på en tabel, der viser, hvordan man kan bestemme monotoni-l
 $f(x) = x^3 - 3x^2 + 2$:
 
 ```
-|    x     | 0 |     1     | 2 |     3    | 
-|  f'(x)   | 0 |    -6     | 0 |     6    | 
-| Monotoni | 0 | aftagende | 0 | stigende |
+|    x     |   -1     |   0   |     1     | 2 |     3    | 
+|  f'(x)   |    9     |   0   |    -6     | 0 |     6    | 
+| Monotoni | stigende |   0   | aftagende | 0 | stigende |
 ``` 
 Her vises en html version af en monotoni-linje, hvor man kan se, hvordan funktionen ændrer sig i forhold til dens differentialkvotient.
 
