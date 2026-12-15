@@ -94,7 +94,7 @@
 |         |                                                                                                   |
 | d.15/12 | [Opgaveregning : tangenter 13.7, monotoniforhold 13.8 og optimering 13.10](/f11_2g_diff/del16.md)          |
 |         |                                                                                                   |
-| d.18/12 | Test i differentialregning                                                                        | 
+| d.18/12 | [Test differentialregning](/afleveringer/OpgavetyperTestDifferentialregning.pdf) | 
 |         |                                                                                                   |
 |         | Projekt i differentialregning ca. 8 moduler, januar 2027.                                         |
 
