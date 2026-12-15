@@ -72,7 +72,7 @@
 ---
 
 <details open>
-  <summary>Differentialregning : bla. grænseværdier, differentialkvotient, aflededet funktion, monotoniforhold</summary>
+  <summary>Differentialregning kap.13 : bla. grænseværdier, differentialkvotient, aflededet funktion, monotoniforhold</summary>
 
 | Lektion | Beskrivelse                                                                                       |
 | ------- | ------------------------------------------------------------------------------------------------- |
