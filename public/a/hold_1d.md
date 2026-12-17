@@ -21,9 +21,9 @@
 |     |9/12-26   | [Oversigt over trig-formler og Opgaver](/f1_trig/del9/del9.md) og [Opstart Aflevering 2](/afleveringer/afl2.md) |                                        |
 |     |11/12-26  | [Matematikprojekt II: Cykelstel, maks 3 personer](/projekter/trig_cykelstel.pdf)      |                                                                  |
 |     |13/12-26  |                                                                                       |***[Aflevering 2](/afleveringer/afl2.md)***                       |
-| 51  |14/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                     |                                                                  |
-|     |15/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                     |                                                                  |
-|     |17/12-26  | ***TEST 1.2*** & Træning                                                              | **Test 1.2 - Trigonometri**                                      |
+| 51  |14/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                  |                                                                  |
+|     |15/12-26  | [Matematikprojekt II](/projekter/trig_cykelstel.pdf)                                  |                                                                  |
+|     |17/12-26  | [***TEST 1.2*** & Træning](/f1_trig/del11/del11.md)                                   | **Test 1.2 - Trigonometri**                                      |
 |     |20/12-26  |                                                                                       |***[Aflever - Projekt 2 : Cykelstel](/projekter/trig_cykelstel.pdf)*** |
 
 <!-- Fagliglæsning - Euklid's Elementerne<!--(/f1_trig/del9_fagliglaes/del9.md) 
