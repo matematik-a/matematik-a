@@ -11,7 +11,7 @@ Se her : [Besvarelse af Aflevering2](/f1_trig/del11/SolutionsAflevering2_1D.pdf)
 
 ## Test fra sidst:
 
-Se her : [Test 1 - Trigonometri ](/public/f1_trig/del11/TEST1A_TRIGONOMETRI.pdf)
+Se her : [Test 1 - Trigonometri ](/f1_trig/del11/TEST1A_TRIGONOMETRI.pdf)
 
 ---------------------------------------------------------------------
 
